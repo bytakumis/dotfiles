@@ -1,0 +1,51 @@
+{
+  "description": "Dia: Ctrl+T and Cmd+T open Vimium bookmarks",
+  "manipulators": [
+    {
+      "type": "basic",
+      "from": {
+        "key_code": "t",
+        "modifiers": {
+          "mandatory": ["control"]
+        }
+      },
+      "to": [
+        {
+          "key_code": "b",
+          "modifiers": ["left_shift"]
+        }
+      ],
+      "conditions": [
+        {
+          "type": "frontmost_application_if",
+          "bundle_identifiers": [
+            "^company\\.thebrowser\\.dia$"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "basic",
+      "from": {
+        "key_code": "t",
+        "modifiers": {
+          "mandatory": ["command"]
+        }
+      },
+      "to": [
+        {
+          "key_code": "b",
+          "modifiers": ["left_shift"]
+        }
+      ],
+      "conditions": [
+        {
+          "type": "frontmost_application_if",
+          "bundle_identifiers": [
+            "^company\\.thebrowser\\.dia$"
+          ]
+        }
+      ]
+    }
+  ]
+}
