@@ -1,0 +1,19 @@
+{
+  "description": "Disable Control + Command + F",
+  "manipulators": [
+    {
+      "type": "basic",
+      "from": {
+        "key_code": "f",
+        "modifiers": {
+          "mandatory": ["control", "command"]
+        }
+      },
+      "to": [
+        {
+          "key_code": "vk_none"
+        }
+      ]
+    }
+  ]
+}
