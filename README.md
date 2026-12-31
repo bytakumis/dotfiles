@@ -19,3 +19,7 @@ $ make setup
   - Todoist
   - Craft
 
+
+## Codex skills
+
+Run `make skills` to install or update `$autonomous-research-loop` for all projects.
